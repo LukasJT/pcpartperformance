@@ -1,5 +1,64 @@
 [
   {
+    "id": "9c71576678e034f942e3003f",
+    "sourceId": "nintendo-announcements",
+    "publisher": "Nintendo",
+    "title": "11/25/26 Nom nom nom! Read more",
+    "url": "https://www.nintendo.com/us/whatsnew/nom-nom-nom/",
+    "kind": "game-announcements",
+    "discoveredAt": "2026-12-01T01:58:18.459Z",
+    "sourcePublishedAt": null,
+    "evidence": "primary-index-lead-needs-original-source-review",
+    "status": "needs_editorial_review",
+    "published": false,
+    "reason": "An announcement is a discovery lead. Confirm each platform release/edition separately; do not create FPS records from it.",
+    "relatedRoutes": [
+      "/performance/"
+    ],
+    "relatedProducts": [],
+    "suggestedVisual": "Use an original explanatory diagram only after the original source establishes the relevant technical facts."
+  },
+  {
+    "id": "252fb70318b58caa1955b3db",
+    "sourceId": "nvidia-announcements",
+    "publisher": "NVIDIA",
+    "title": "NVIDIA and Partners Power Israel’s AI Infrastructure Buildout",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
+    "kind": "hardware-announcements",
+    "discoveredAt": "2026-12-01T01:58:17.898Z",
+    "sourcePublishedAt": null,
+    "evidence": "primary-index-lead-needs-original-source-review",
+    "status": "needs_editorial_review",
+    "published": false,
+    "reason": "Check the original announcement and exact market/variant before proposing a catalog or news change.",
+    "relatedRoutes": [
+      "/news/",
+      "/hardware/graphics-cards/"
+    ],
+    "relatedProducts": [],
+    "suggestedVisual": "Use an original explanatory diagram only after the original source establishes the relevant technical facts."
+  },
+  {
+    "id": "b9bca38327945caf56268ea1",
+    "sourceId": "nvidia-announcements",
+    "publisher": "NVIDIA",
+    "title": "NVIDIA Announces Expanded National Security and Export Controls Compliance Programs",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+    "kind": "hardware-announcements",
+    "discoveredAt": "2026-12-01T01:58:17.898Z",
+    "sourcePublishedAt": null,
+    "evidence": "primary-index-lead-needs-original-source-review",
+    "status": "needs_editorial_review",
+    "published": false,
+    "reason": "Check the original announcement and exact market/variant before proposing a catalog or news change.",
+    "relatedRoutes": [
+      "/news/",
+      "/hardware/graphics-cards/"
+    ],
+    "relatedProducts": [],
+    "suggestedVisual": "Use an original explanatory diagram only after the original source establishes the relevant technical facts."
+  },
+  {
     "id": "91a07bc6dccb8f3101f30eb6",
     "sourceId": "nintendo-announcements",
     "publisher": "Nintendo",
