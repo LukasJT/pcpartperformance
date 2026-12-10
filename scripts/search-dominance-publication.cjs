@@ -7,6 +7,7 @@ const { createHash } = require('node:crypto');
 const articles = require('../data/search-dominance-articles.json');
 const authorization = require('../data/search-dominance-authorization.json');
 const expansion = require('./guide-expansion.cjs');
+const comparison = require('./comparison-guides/index.cjs');
 const { DOMAIN } = require('./program-routing.cjs');
 
 const author = 'PC Part Performance';
@@ -123,13 +124,15 @@ function integrate({ root, shell, write, esc }) {
   if (process.env.PROGRAM_PREVIEW === '1') return;
   const first = validate(articles, authorization);
   const next = expansion.validate(expansion.records, expansion.approval);
-  const rows = [...first, ...next];
+  const third = comparison.validate(comparison.records, comparison.approval);
+  const rows = [...first, ...next, ...third];
+  const isThird = row => Number(row.id) >= 301;
   for (const field of ['id', 'slug', 'title', 'description']) {
     assert.equal(new Set(rows.map(row => row[field])).size, rows.length, 'Duplicate guide ' + field);
   }
   const byId = new Map(rows.map(article => [article.id, article]));
   const directoryGroups = new Map(groups);
-  for (const row of next) {
+  for (const row of [...next, ...third]) {
     const id = 'guide-' + row.group.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/-$/, '');
     directoryGroups.set(row.group, [id, row.group]);
   }
@@ -154,8 +157,10 @@ function integrate({ root, shell, write, esc }) {
   fs.copyFileSync(path.join(__dirname, 'hardware-research.css'), path.join(root, 'hardware-research.css'));
   for (const row of rows) {
     const route = routeFor(row);
-    const releaseDate = row.body ? expansion.approval.releaseDate : authorization.releaseDate;
-    const body = row.body
+    const releaseDate = isThird(row) ? comparison.approval.releaseDate : row.body ? expansion.approval.releaseDate : authorization.releaseDate;
+    const body = isThird(row)
+      ? comparison.render(row, esc, author, library, directoryGroups.get(row.group)[0])
+      : row.body
       ? expansion.render(row, esc, author, library, directoryGroups.get(row.group)[0])
       : renderArticle(row, byId, esc, releaseDate);
     const schema = { '@context': 'https://schema.org', '@type': 'Article', headline: row.title, description: row.description,
@@ -172,7 +177,7 @@ function integrate({ root, shell, write, esc }) {
     const links = rows.filter(row => row.group === key).map(row => `<li><a href="${routeFor(row)}">${esc(row.title)}</a></li>`).join('');
     return `<section id="${id}" class="research-directory-group"><h2>${esc(title)}</h2><ul>${links}</ul></section>`;
   }).join('');
-  const description = 'Browse source-backed guides to graphics cards, PC builds, console settings, local AI and hardware upgrades.';
+  const description = 'Browse source-backed guides and head-to-head comparisons of graphics cards, processors, phones, consoles and handhelds, plus PC build, GTA VI and local AI hardware guides.';
   write(library.slice(1, -1), withCss(shell('Hardware Research Guides', 'learn', `<div class="research-directory" data-hardware-research-library>
     <header class="page-heading"><div><h1>Hardware Research Guides</h1><p>${esc(description)}</p></div></header>
     <nav aria-label="Guide topics"><ul>${groupNav}</ul></nav>${groupSections}</div>`, { description })));
@@ -195,7 +200,8 @@ function integrate({ root, shell, write, esc }) {
   newSearch.push({ id: 'hardware-research-guides', title: 'Hardware Research Guides', url: library, kind: 'Hardware guide', aliases: [] });
   fs.writeFileSync(searchFile, JSON.stringify([...search.filter(row => !planned.has(row.url)), ...newSearch]));
   fs.writeFileSync(metadataFile, JSON.stringify(metadata, null, 2));
-  console.log('Release build generated ' + rows.length + ' owner-approved hardware guides.');
+  const linked = comparison.linkProducts(root, third, esc);
+  console.log('Release build generated ' + rows.length + ' owner-approved hardware guides (' + third.length + ' comparison guides; ' + linked + ' product pages linked).');
 }
 
 module.exports = { integrate, validate, routeFor, library };
