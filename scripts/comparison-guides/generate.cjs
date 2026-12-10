@@ -11,6 +11,11 @@ const P = require('./phone.cjs');
 const D = require('./devices.cjs');
 const R = require('./roundups.cjs');
 const T = require('./gta.cjs');
+const PSU = require('./psu.cjs');
+const STILL = require('./still.cjs');
+const MB = require('./board.cjs');
+const EQ = require('./console-gpu.cjs');
+const X = require('./extra-pairs.cjs');
 const { validateBody } = require('../guide-expansion.cjs');
 
 const RELEASE = '2026-12-09';
@@ -19,6 +24,9 @@ const gpus = records.filter(r => r.cat === 'gpu');
 const cpus = records.filter(r => r.cat === 'cpu');
 const devices = records.filter(r => r.cat === 'console' || r.cat === 'handheld');
 const phones = P.load();
+
+// Keep titles inside search-result width where a suffix can go.
+const tidy = title => (title.length > 70 ? title.replace(/ Specs Compared$/, '') : title);
 
 function build(ctx) {
   return [
@@ -30,7 +38,15 @@ function build(ctx) {
     ...P.pairs(phones).map(([a, b]) => P.article(a, b, ctx)),
     ...R.phoneRoundups(phones, ctx),
     ...D.pairs(devices).map(([a, b]) => D.article(a, b, ctx)),
-  ];
+    // Batch 2 (appended so batch 1 ids stay stable).
+    ...PSU.articles(records, ctx),
+    ...STILL.articles(records, ctx),
+    ...MB.articles(records, ctx),
+    ...EQ.articles(records, ctx),
+    ...X.gpuPairs(gpus).map(([a, b]) => G.article(a, b, ctx)),
+    ...X.cpuPairs(cpus).map(([a, b]) => C.article(a, b, ctx)),
+    ...X.phonePairs(phones).map(([a, b]) => P.article(a, b, ctx)),
+  ].map(row => ({ ...row, title: tidy(row.title) }));
 }
 
 const first = build({ related: () => [] });
@@ -82,5 +98,5 @@ fs.writeFileSync(approvalFile, JSON.stringify({
   approvedArticleCount: out.length,
   contentSha256: createHash('sha256').update(JSON.stringify(out)).digest('hex'),
   personalReviewAttestationRecorded: false,
-  ownerInstruction: 'we need to make more articles for pcpartperformance.com, go make 300+ articles comparing different phones, phone sizes, comparing gpus, best hardware for gta 6 etc... come up with 300+ high quality articles that would get search traffic and do seo for the site',
+  ownerInstruction: 'we need to make more articles for pcpartperformance.com, go make 300+ articles comparing different phones, phone sizes, comparing gpus, best hardware for gta 6 etc... come up with 300+ high quality articles that would get search traffic and do seo for the site. Follow-up: DO WAY WAY MORE HIGH QUALITY',
 }, null, 2) + '\n');
