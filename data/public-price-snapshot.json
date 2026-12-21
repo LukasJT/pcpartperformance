@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "policy": "daily-checked-snapshot",
-  "generatedAt": "2026-12-20T17:18:56.303Z",
+  "generatedAt": "2026-12-21T21:02:57.066Z",
   "observations": [
     {
       "schema": 1,
@@ -23,12 +23,12 @@
       "currency": "CAD",
       "price": 903.99,
       "condition": "new",
-      "inStock": true,
-      "availability": "in-stock",
+      "inStock": false,
+      "availability": "out-of-stock",
       "url": "https://www.canadacomputers.com/en/desktop-memory/248739/corsair-vengeance-32gb-2x16gb-ddr5-6000mhz-cl30-udimm-cmk32gx5m2b6000c30.html",
-      "checkedAt": "2026-12-20T17:18:54.585Z",
-      "availabilityCheckedAt": "2026-12-20T17:18:54.585Z",
-      "expiresAt": "2026-12-21T17:18:54.585Z",
+      "checkedAt": "2026-12-21T21:02:56.340Z",
+      "availabilityCheckedAt": "2026-12-21T21:02:56.340Z",
+      "expiresAt": "2026-12-22T21:02:56.340Z",
       "charges": {
         "tax": "excluded",
         "shipping": "excluded"
@@ -38,7 +38,7 @@
         "publisher": "Canada Computers",
         "url": "https://www.canadacomputers.com/en/desktop-memory/248739/corsair-vengeance-32gb-2x16gb-ddr5-6000mhz-cl30-udimm-cmk32gx5m2b6000c30.html"
       },
-      "eligibleForNewPurchaseMinimum": true,
+      "eligibleForNewPurchaseMinimum": false,
       "availabilityBasis": "retailer-product-online-offer-not-local-store-inventory"
     },
     {
@@ -64,9 +64,9 @@
       "inStock": true,
       "availability": "in-stock",
       "url": "https://www.corsair.com/ca/en/p/memory/cmk32gx4m2e3200c16/vengeance-lpx-32gb-2-x-16gb-ddr4-dram-3200mhz-c16-memory-kit-black-cmk32gx4m2e3200c16",
-      "checkedAt": "2026-12-20T17:18:55.059Z",
-      "availabilityCheckedAt": "2026-12-20T17:18:55.059Z",
-      "expiresAt": "2026-12-21T17:18:55.059Z",
+      "checkedAt": "2026-12-21T21:02:56.932Z",
+      "availabilityCheckedAt": "2026-12-21T21:02:56.932Z",
+      "expiresAt": "2026-12-22T21:02:56.932Z",
       "charges": {
         "tax": "excluded",
         "shipping": "excluded"
@@ -102,9 +102,9 @@
       "inStock": true,
       "availability": "in-stock",
       "url": "https://www.corsair.com/us/en/p/memory/cmk32gx4m2e3200c16/vengeance-lpx-32gb-2-x-16gb-ddr4-dram-3200mhz-c16-memory-kit-black-cmk32gx4m2e3200c16",
-      "checkedAt": "2026-12-20T17:18:54.782Z",
-      "availabilityCheckedAt": "2026-12-20T17:18:54.782Z",
-      "expiresAt": "2026-12-21T17:18:54.782Z",
+      "checkedAt": "2026-12-21T21:02:56.607Z",
+      "availabilityCheckedAt": "2026-12-21T21:02:56.607Z",
+      "expiresAt": "2026-12-22T21:02:56.607Z",
       "charges": {
         "tax": "excluded",
         "shipping": "excluded"
