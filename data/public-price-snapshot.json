@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "policy": "daily-checked-snapshot",
-  "generatedAt": "2026-12-22T19:17:58.384Z",
+  "generatedAt": "2026-12-23T18:58:31.766Z",
   "observations": [
     {
       "schema": 1,
@@ -26,9 +26,9 @@
       "inStock": true,
       "availability": "in-stock",
       "url": "https://www.canadacomputers.com/en/desktop-laptop-internal-ssds/233285/samsung-990-pro-1tb-m-2-nvme-pcie-4-0-solid-state-drive-mz-v9p1t0b-am.html",
-      "checkedAt": "2026-12-22T19:17:57.120Z",
-      "availabilityCheckedAt": "2026-12-22T19:17:57.120Z",
-      "expiresAt": "2026-12-23T19:17:57.120Z",
+      "checkedAt": "2026-12-23T18:58:30.272Z",
+      "availabilityCheckedAt": "2026-12-23T18:58:30.272Z",
+      "expiresAt": "2026-12-24T18:58:30.272Z",
       "charges": {
         "tax": "excluded",
         "shipping": "excluded"
@@ -64,9 +64,9 @@
       "inStock": false,
       "availability": "out-of-stock",
       "url": "https://www.canadacomputers.com/en/desktop-memory/248739/corsair-vengeance-32gb-2x16gb-ddr5-6000mhz-cl30-udimm-cmk32gx5m2b6000c30.html",
-      "checkedAt": "2026-12-22T19:17:57.115Z",
-      "availabilityCheckedAt": "2026-12-22T19:17:57.115Z",
-      "expiresAt": "2026-12-23T19:17:57.115Z",
+      "checkedAt": "2026-12-23T18:58:30.268Z",
+      "availabilityCheckedAt": "2026-12-23T18:58:30.268Z",
+      "expiresAt": "2026-12-24T18:58:30.268Z",
       "charges": {
         "tax": "excluded",
         "shipping": "excluded"
@@ -75,6 +75,44 @@
         "kind": "public-retailer-structured-data",
         "publisher": "Canada Computers",
         "url": "https://www.canadacomputers.com/en/desktop-memory/248739/corsair-vengeance-32gb-2x16gb-ddr5-6000mhz-cl30-udimm-cmk32gx5m2b6000c30.html"
+      },
+      "eligibleForNewPurchaseMinimum": false,
+      "availabilityBasis": "retailer-product-online-offer-not-local-store-inventory"
+    },
+    {
+      "schema": 1,
+      "policy": "daily-checked-snapshot",
+      "productId": "retail-samsung-990-evo-plus-1-tb",
+      "name": "Samsung 990 EVO Plus 1 TB",
+      "itemName": "Samsung 990 Evo Plus  1TB M.2 NVMe PCIe 4.0  Solid State Drive",
+      "sku": "MZ-V9S1T0B/AM",
+      "retailerMpn": "MZ-V9S1T0B/AM",
+      "retailerSku": "SSSAS00242",
+      "exactVariant": true,
+      "variant": null,
+      "memoryVariant": null,
+      "revision": null,
+      "merchantId": "canada-computers",
+      "merchant": "Canada Computers",
+      "seller": "Canada Computers & Electronics",
+      "region": "CA",
+      "currency": "CAD",
+      "price": 379.99,
+      "condition": "new",
+      "inStock": false,
+      "availability": "out-of-stock",
+      "url": "https://www.canadacomputers.com/en/desktop-laptop-internal-ssds/265360/samsung-990-evo-plus-1tb-m-2-nvme-pcie-4-0-solid-state-drive-mz-v9s1t0b-am.html",
+      "checkedAt": "2026-12-23T18:58:31.071Z",
+      "availabilityCheckedAt": "2026-12-23T18:58:31.071Z",
+      "expiresAt": "2026-12-24T18:58:31.071Z",
+      "charges": {
+        "tax": "excluded",
+        "shipping": "excluded"
+      },
+      "source": {
+        "kind": "public-retailer-structured-data",
+        "publisher": "Canada Computers",
+        "url": "https://www.canadacomputers.com/en/desktop-laptop-internal-ssds/265360/samsung-990-evo-plus-1tb-m-2-nvme-pcie-4-0-solid-state-drive-mz-v9s1t0b-am.html"
       },
       "eligibleForNewPurchaseMinimum": false,
       "availabilityBasis": "retailer-product-online-offer-not-local-store-inventory"
@@ -102,9 +140,9 @@
       "inStock": true,
       "availability": "in-stock",
       "url": "https://www.corsair.com/ca/en/p/memory/cmk32gx4m2e3200c16/vengeance-lpx-32gb-2-x-16gb-ddr4-dram-3200mhz-c16-memory-kit-black-cmk32gx4m2e3200c16",
-      "checkedAt": "2026-12-22T19:17:58.120Z",
-      "availabilityCheckedAt": "2026-12-22T19:17:58.120Z",
-      "expiresAt": "2026-12-23T19:17:58.120Z",
+      "checkedAt": "2026-12-23T18:58:31.225Z",
+      "availabilityCheckedAt": "2026-12-23T18:58:31.225Z",
+      "expiresAt": "2026-12-24T18:58:31.225Z",
       "charges": {
         "tax": "excluded",
         "shipping": "excluded"
@@ -140,9 +178,9 @@
       "inStock": true,
       "availability": "in-stock",
       "url": "https://www.corsair.com/us/en/p/memory/cmk32gx4m2e3200c16/vengeance-lpx-32gb-2-x-16gb-ddr4-dram-3200mhz-c16-memory-kit-black-cmk32gx4m2e3200c16",
-      "checkedAt": "2026-12-22T19:17:58.111Z",
-      "availabilityCheckedAt": "2026-12-22T19:17:58.111Z",
-      "expiresAt": "2026-12-23T19:17:58.111Z",
+      "checkedAt": "2026-12-23T18:58:31.085Z",
+      "availabilityCheckedAt": "2026-12-23T18:58:31.085Z",
+      "expiresAt": "2026-12-24T18:58:31.085Z",
       "charges": {
         "tax": "excluded",
         "shipping": "excluded"
